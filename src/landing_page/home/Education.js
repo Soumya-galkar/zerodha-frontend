@@ -1,0 +1,22 @@
+import React from 'react';
+function Education() {
+    return ( 
+    <div className='container'>
+    <div className='row '>
+        <div className='col-6'>
+            <img src="media/index-education.svg" alt="Education Illustration" className='mb-4' style={{width:"40%"}} />
+        </div>
+<div className='col-6 '>
+            <h1 className='  mb-4'>FREE and OPEN SOURCE</h1>
+            <p>Varsity, the largest online stock market education book in the world covering everything from the basics to advanced trading.</p>
+<a  href='' style={{textDecoration:"none",marginTop:"2px" }} >Varsity <i class="bi bi-arrow-right"></i></a>
+<p className='mt-5'>TradingQ&A, the most active trading and investment community in India for all your market related queries.</p>
+<a style={{textDecoration:"none"}} href="">TradingQ&A <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+
+        </div>
+    </div>
+        );
+    }
+export default Education;
