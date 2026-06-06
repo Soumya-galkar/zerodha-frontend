@@ -2,8 +2,8 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import 'react-toastify/dist/ReactToastify.css';
 import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+// import App from './App';
+// import reportWebVitals from './reportWebVitals';
 import HomePage from './landing_page/home/HomePage';
 import{ BrowserRouter,Routes,Route } from 'react-router-dom';
 import Signup from './landing_page/signup/Signup';
@@ -35,4 +35,3 @@ root.render(
   </BrowserRouter>
 );
 
-reportWebVitals();
